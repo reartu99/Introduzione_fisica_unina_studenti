@@ -120,7 +120,7 @@ Questa app genera dei codici qr che, una volta scannerizzati dal ristoratore, ga
 	 - Ma anche se non lo si supera si possono comunque seguire i corsi ed immatricolarsi. Il TOLC è però obbligatorio e deve essere svolto al più presto
 	 - Altre informazioni importanti sul TOLC si trovano a questo  [link](http://www.fisica.unina.it/documents/12375590/12932662/Guida+all%27iscrizione+al+CdL+Fisica/4e5996ae-e827-4eb9-b14d-cf29b37ee05b)
  - Entro quando bisogna immatricolarsi?
-	 - Le iscrizioni aprono il 17 luglio e chiudono il 31 ottobre quest'anno (23-24)
+	 - Normalmente entro il 31 ottobre dell'anno corrente ma al 99% viene istitutito un prolungamento fino a fine gennaio con mora che spesso e volentieri viene annullata.
  - Come posso registrarmi ai corsi?
 	 - Connettetevi al sito docenti, usate la barra di ricerca per cercare il profilo del professore, cliccare la sezione degli insegnamenti e iscriversi al corso desiderato
  - Qual è il processo di iscrizione agli esami?
